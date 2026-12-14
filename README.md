@@ -1,48 +1,21 @@
-<a href="https://juszczyk.codes">
-  <img src="./assets/header.webp" width="100%" alt="Mateusz Juszczyk — interfaces, systems, and the details in between. Visit juszczyk.codes." />
-</a>
+<a href="https://www.juszczyk.codes/en"><img src="./assets/mateusz.svg" width="100%" alt="MATEUSZ, spelled out in seven keycaps"></a>
 
-### Hey, I'm Mateusz.
+**Full-stack developer in Tri-City, Poland.** I build web apps, AI tools and native macOS software. Sometimes keyboards, too.
 
-**Junior Developer at [Algoteque](https://algoteque.com)** · Based in Poland
+I'm looking for a junior frontend, full-stack or AI engineering role, remote or hybrid in Tri-City. [Write to me](mailto:juszczyk.m@icloud.com).
 
-I build for the screen, the server, and sometimes the desk underneath them.
-My work spans web interfaces, full-stack applications, applied AI, and custom mechanical keyboards.
+Press any key to continue:
 
-I like understanding how the whole thing fits together: the interaction someone notices, the API behind it, and the small decisions that make it hold up in everyday use.
+<p align="center">
+<a href="https://www.juszczyk.codes/en/work/menedzer-ocen-okresowych"><img src="./assets/key-hacknation.svg" width="276" alt="HackNation 2026: top 5 finalist, a civil service review app built in 24 hours"></a>
+<a href="https://panecord.app"><img src="./assets/key-panecord.svg" width="276" alt="PaneCord: native Discord client in SwiftUI and Rust"></a>
+<a href="https://www.juszczyk.codes/en/work/watch-desk"><img src="./assets/key-watch-desk.svg" width="276" alt="Watch Desk: inventory app, REST API and a 29-tool MCP server"></a>
+<a href="https://github.com/MateuszJuszczyk/nano-banana-3d"><img src="./assets/key-nano-banana.svg" width="276" alt="Nano Banana 3D: agent skill that turns pictures into Blender code"></a>
+<a href="https://github.com/MateuszJuszczyk/rift"><img src="./assets/key-rift.svg" width="276" alt="Rift: React 19 and TypeScript component study"></a>
+<a href="https://www.juszczyk.codes/en/keyboards"><img src="./assets/key-keyboards.svg" width="276" alt="Keyboards: three open-source cases, Clover TKL, Katana60 and Shark60"></a>
+<a href="https://www.juszczyk.codes/en"><picture><source media="(max-width: 640px)" srcset="./assets/key-space-mobile.svg"><img src="./assets/key-space.svg" width="552" alt="Space bar: juszczyk.codes, my website with every project"></picture></a>
+<a href="https://www.linkedin.com/in/mateusz-juszczyk-381a78422/"><img src="./assets/key-linkedin.svg" width="138" alt="LinkedIn"></a>
+<a href="https://x.com/jooszczyk"><img src="./assets/key-x.svg" width="138" alt="X, @jooszczyk"></a>
+</p>
 
-**[Explore my work → juszczyk.codes](https://juszczyk.codes)**
-
-<br />
-
-#### FROM INTERFACE TO INFRASTRUCTURE
-
-**Frontend** · TypeScript, React / Next.js, Vue / Nuxt  
-**Backend & cloud** · Cloudflare Workers, Hono, D1, Drizzle  
-**Applied AI** · LLM integrations, agentic workflows, evaluation  
-**Also in the toolbox** · WordPress, WooCommerce, CAD
-
-<br />
-
-#### A FEW THINGS FROM THE WORKBENCH
-
-**[Web products & experiments ↗](https://juszczyk.codes/#work)**  
-Commerce, operations tools, and applications built around the way people actually work. The stories behind them live on my portfolio.
-
-**[Clover TKL ↗](https://github.com/MateuszJuszczyk/Clover-TKL)**  
-An open-source mechanical keyboard with three mounting options and a triple-weight construction. A different kind of interface design.
-
-**[Katana60 ↗](https://github.com/MateuszJuszczyk/Katana60) · [Shark60 ↗](https://github.com/MateuszJuszczyk/shark60)**  
-Compact keyboard designs exploring materials, mounting, and the feel of a finished object.
-
-<br />
-
-#### CURRENTLY CURIOUS ABOUT
-
-AI workflows I can inspect and trust. Interfaces that stay useful offline. Moving product logic to the edge. And why a tiny design detail can change how an entire product feels.
-
----
-
-[Portfolio](https://juszczyk.codes) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/mateusz-juszczyk-381a78422/) &nbsp; / &nbsp; [X](https://x.com/jooszczyk) &nbsp;
-
-<sub>Good software. Thoughtful hardware. Always something on the workbench.</sub>
+<p align="center"><sub>Away from keyboard: kitesurfing, snowboarding, lifting, travel.</sub></p>
